@@ -2,7 +2,7 @@ class Zone < Formula
   desc "macOS focus sessions that keep selected apps open and close the rest"
   homepage "https://github.com/linares222/zone-focus-app"
   url "https://github.com/linares222/zone-focus-app.git", branch: "main"
-  version "0.1.0"
+  version "0.1.1"
   license "MIT"
 
   depends_on xcode: ["16.0", :build]
